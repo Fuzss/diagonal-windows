@@ -1,10 +1,10 @@
 {
-    "minecraft": "26.4",
+    "minecraft": "26.4.1",
     "mod": {
         "id": "diagonalwindows",
         "group": "fuzs.diagonalwindows",
         "name": "Diagonal Windows",
-        "version": "26.4.0",
+        "version": "26.4.1",
         "authors": [
             "Fuzs",
             "XFactHD"
